@@ -1,6 +1,6 @@
 # Farm and Market Prices
 
-**[▶ Live demo](https://nealbernardo.github.io/Nueva-Ecija-crop-price/)**
+**[▶ Live demo](https://nealbernardo.github.io/farm-and-market-prices/)**
 
 ![Farm and Market Prices price board](screenshot.png)
 
