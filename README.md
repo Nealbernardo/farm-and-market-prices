@@ -1,10 +1,10 @@
-# Nueva Ecija Crop Prices
+# Farm and Market Prices
 
 **[▶ Live demo](https://nealbernardo.github.io/Nueva-Ecija-crop-price/)**
 
-![Nueva Ecija Crop Prices price board](screenshot.png)
+![Farm and Market Prices price board](screenshot.png)
 
-Nueva Ecija Crop Prices is a one-page price board for farm produce in Nueva Ecija. It shows what traders pay farmers for palay and what shoppers pay for rice, vegetables, fruit, fish, meat and eggs. It also lists national average market prices, so you can compare local prices with the rest of the country.
+Farm and Market Prices is a one-page price board for farm produce in Nueva Ecija. It shows what traders pay farmers for palay and what shoppers pay for rice, vegetables, fruit, fish, meat and eggs. It also lists national average market prices, so you can compare local prices with the rest of the country.
 
 Every price comes from a published report, and each one links to that report.
 

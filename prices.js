@@ -1,6 +1,6 @@
 /*
-  Presyo ng Ani - price list
-  ==========================
+  Farm and Market Prices - price list
+  ==================================
   To add a new price, copy one line, change the values, and save.
   Newest or oldest order does not matter; the page sorts by date.
 
