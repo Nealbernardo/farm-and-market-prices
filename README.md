@@ -24,14 +24,13 @@ Prices are in pesos per kilo unless the row says otherwise. "Farmgate" is what t
 
 | File | What it holds |
 |---|---|
-| `index.html` | The page: layout, search, filters, trend lines and the history pop-up |
-| `prices.js` | Every price, one line each, in `window.PRICES` |
+| `index.html` | The whole app: layout, search, filters, trend lines, the history pop-up, and every price in `window.PRICES` |
 
-You only need to touch `prices.js` to update prices. The page sorts by date and builds each product's history on its own, so the order of lines doesn't matter.
+To update prices, edit the price list near the bottom of `index.html` (the `window.PRICES` block). The page sorts by date and builds each product's history on its own, so the order of lines doesn't matter.
 
 ## Adding a price
 
-Copy an existing line in `prices.js`, change the values and save. Each line has these fields:
+Copy an existing line in the price list in `index.html`, change the values and save. Each line has these fields:
 
 | Field | Meaning |
 |---|---|
@@ -58,7 +57,7 @@ National averages from DA Bantay Presyo are added as a block: one `.map(...)` li
 
 ## How updates work
 
-A scheduled task checks for new reports and adds prices to `prices.js`. It only adds a price when:
+A scheduled task checks for new reports and adds prices to the price list in `index.html`. It only adds a price when:
 
 - the number is written in the source
 - the price is for Nueva Ecija, Central Luzon or a national average
