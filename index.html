@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presyo ng Ani</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Presyo ng Ani</h1>
+      <p>Alamin ang presyo bago ka magbenta o mamili.</p>
+    </div>
+  </header>
+  <main>
+    <p id="abiso" role="status" hidden></p>
+    <div class="grid">
+      <label>Hanapin ang produkto o lugar <input id="hanap" type="search" placeholder="hal. palay"></label>
+      <label>Uri <select id="uri"><option value="">Lahat</option></select></label>
+    </div>
+    <section id="listahan"></section>
+
+    <details>
+      <summary>Para sa mga tagaulat ng presyo</summary>
+      <form id="login" class="grid">
+        <label>Email <input name="email" type="email" required></label>
+        <label>Password <input name="password" type="password" required></label>
+        <button>Mag-log in</button>
+      </form>
+      <div id="tagaulat" hidden>
+        <form id="porma" class="grid">
+          <label>Produkto <input name="produkto" required minlength="2" maxlength="60"></label>
+          <label>Uri <select name="uri"></select></label>
+          <label>Presyo bawat kilo (₱) <input name="presyo" type="number" min="0.01" step="0.01" required></label>
+          <label>Palengke at bayan <input name="lugar" required minlength="2" maxlength="80"></label>
+          <button>Idagdag ang presyo</button>
+        </form>
+        <button id="labas" type="button">Mag-log out</button>
+      </div>
+    </details>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+  <script src="ocr.js"></script>
+</body>
+</html>
